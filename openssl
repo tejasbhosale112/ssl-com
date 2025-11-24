@@ -1,0 +1,23 @@
+OPEN SSL
+openssl rand -base64 12
+pwgen
+pwgen 12 10
+openssl genrsa -out xyz.txt.2048
+ls
+open  xyz.txt
+openssl genrsa
+
+TRIVY
+installation steps
+sudo apt install trivy
+trivy --version
+trivy image python:3.4
+trivy --severity HIGH image python:3.4
+
+GOOGLE DORKING 
+site: amazon.com
+inurl:admin
+inurl:login
+intitle:webcam xp5
+intext:process
+intext:username filetype:log
